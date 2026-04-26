@@ -1,5 +1,1 @@
-<JSBSimProperties>
-    <Property name="someProperty">value</Property>
-    <Property name="anotherProperty">anotherValue</Property>
-    <!-- Add additional properties here -->
-</JSBSimProperties>
+[Content of Systems/TriCorde-jsbsim-properties.xml]
